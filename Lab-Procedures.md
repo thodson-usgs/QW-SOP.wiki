@@ -1,2 +1,3 @@
-* Reagent Prep.
-* Reagent Ordering
+* Reagent Preparation
+* Nitrate Standard Preparation
+* Chlorophyll Standard Preparation
