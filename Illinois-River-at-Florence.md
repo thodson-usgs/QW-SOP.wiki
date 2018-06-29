@@ -13,7 +13,7 @@ In addition to instrumentation and equipment required for power supply, data log
 
 ## Maintenance
 ### Calibration and Cleaning
-This site requires calibration and cleaning at least once per month.
+This site requires [calibration and cleaning](Water-Quality-Gage-Cleaning-and-Calibration) at least once per month.
 ### Low Flow
 Sensors can deploy during all flow conditions.
 ### Winter
