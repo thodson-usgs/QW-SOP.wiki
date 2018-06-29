@@ -1,3 +1,2 @@
-# Reagent Prep.
-
-# Reagent Ordering
+* Reagent Prep.
+* Reagent Ordering
