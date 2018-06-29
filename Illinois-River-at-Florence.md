@@ -1,5 +1,6 @@
 # USGS 05586300 Illinois River at Florence, IL
 Principle: [David Fazio](mailto:djfazio@usgs.gov)
+
 ## Location
 Latitude 39°37'58", Longitude 90°36'28" referenced to North American Datum of 1983, in NE 1/4 SE 1/4 NW 1/4 sec.25, T.14 N., R.14 W., Pike County, IL, Hydrologic Unit 07130011, on right upstream bridge-protection cell of Route 100/106 bridge, 0.3 miles east of Township Road 3982E, 0.3 miles north of Florence, 3 miles southwest of Bloomfield, 62 miles downstream from La Moine River, and mile 56.0
 
@@ -18,4 +19,5 @@ Sensors can deploy during all flow conditions.
 ### Winter
 Sensors can deploy during all seasons.
 
-## Notes
+## History
+* 2018-06-29: wiki page created by TOH
