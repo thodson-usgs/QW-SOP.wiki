@@ -1,5 +1,5 @@
 * [Home](Home)
-* [Lab Procedures](Lab_Procedures)
-* [Field Procedures](Field_Procedures)
+* [Lab Procedures](Lab-Procedures)
+* [Field Procedures](Field-Procedures)
 * [Instrumentation](Instrumentation)
-* [Field Sites](Field_Sites)
+* [Field Sites](Field-Sites)
